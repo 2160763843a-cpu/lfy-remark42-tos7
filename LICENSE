@@ -1,0 +1,79 @@
+================================================================================
+TerraMaster TOS 7 Packaging Files License (MIT License)
+================================================================================
+
+Copyright (c) 2026 LFY
+
+Applies to the TerraMaster TOS 7 packaging configuration, scripts, original
+vector icon, localization file, and documentation in this repository
+(lfy-remark42/src/config.ini, lfy-remark42/src/docker-compose.yml,
+lfy-remark42/src/lfy-remark42.lang, lfy-remark42/src/lfy-remark42.svg,
+lfy-remark42/build.sh, and lfy-remark42/README.md).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+Upstream Software & Unmodified Redistribution Notice (MIT License)
+================================================================================
+
+This TerraMaster TOS 7 Docker application package (App ID: lfy-remark42) is an
+unofficial third-party community package maintained by LFY. It is NOT an
+official release from or endorsed by the Remark42 project maintainers.
+
+Upstream Software: Remark42
+Upstream Copyright: Copyright (c) 2021 Umputun
+Upstream Repository: https://github.com/umputun/remark42
+Upstream Documentation: https://remark42.com/docs/getting-started/installation/
+Upstream License: MIT License
+Official Docker Hub Image: umputun/remark42:v1.19.0
+  (https://hub.docker.com/r/umputun/remark42)
+
+Unmodified Redistribution Statement:
+This package redistributes upstream Remark42 strictly unmodified and
+exclusively by referencing the official Docker Hub multi-arch container image
+umputun/remark42:v1.19.0 in docker-compose.yml. No upstream Remark42 source
+code or binary artifacts are modified, recompiled, or bundled inside the TOS 7
+.tar.gz distribution archives.
+
+Below is the complete, verbatim upstream MIT License text copied from
+upstream Remark42 (LICENSE, tag v1.19.0):
+
+================================================================================
+
+MIT License
+
+Copyright (c) 2021 Umputun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

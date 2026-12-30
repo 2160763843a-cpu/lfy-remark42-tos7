@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Remark42（社区打包版）"
+auth = "LFY"
+descript = "轻量级、注重隐私的自托管评论引擎，内置 BoltDB 嵌入式数据库，支持 Markdown 语法、多认证方式登录（OAuth / 邮件 / 匿名）与每日自动备份，所有评论与数据均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 Remark42（MIT）打包，非官方出品。上游项目：https://github.com/umputun/remark42"
+release_note = "1. 首次发布 1.19.0，原样引用官方 Docker Hub 多架构镜像 umputun/remark42:v1.19.0（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1001:1001）离线就绪运行，首次启动自动原子生成随机 SECRET（0600），持久化挂载 ./data:/srv/var，内置 /usr/local/bin/healthcheck（/ping）健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine，默认映射端口 18442。内置交互演示界面地址为 http://<NAS-IP>:18442/web/（上游设计根路径 / 返回 404）；首次启动会自动在 data/.secret 生成随机 SECRET。公网部署前，请在 HTTPS 反向代理后配置真实 REMARK_URL、接入 OAuth/邮件认证并按需设置 AUTH_ANON=false。"
+
+[zh-hk]
+name = "Remark42（社群打包版）"
+auth = "LFY"
+descript = "輕量級、注重隱私的自託管評論引擎，內建 BoltDB 嵌入式資料庫，支援 Markdown 語法、多驗證方式登入（OAuth / 郵件 / 匿名）與每日自動備份，所有評論與資料均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 Remark42（MIT）打包，非官方出品。上游專案：https://github.com/umputun/remark42"
+release_note = "1. 首次發佈 1.19.0，原樣引用官方 Docker Hub 多架構映像 umputun/remark42:v1.19.0（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1001:1001）離線就緒執行，首次啟動自動原子產生隨機 SECRET（0600），持久化掛載 ./data:/srv/var，內建 /usr/local/bin/healthcheck（/ping）健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine，預設對應連接埠 18442。內建互動展示介面位址為 http://<NAS-IP>:18442/web/（上游設計根路徑 / 回傳 404）；首次啟動會自動在 data/.secret 產生隨機 SECRET。公網部署前，請在 HTTPS 反向代理後設定真實 REMARK_URL、接入 OAuth/郵件驗證並按需設定 AUTH_ANON=false。"
+
+[en-us]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[ko-kr]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[ja-jp]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[de-de]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[fr-fr]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[it-it]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[es-es]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[hu-hu]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[pl-pl]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[tr-tr]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[ru-ru]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[pt-pt]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[cs-cz]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[da-dk]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[nl-nl]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[nb-no]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[sv-se]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[el-gr]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[ro-ro]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[th-th]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[vi-vn]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[id-id]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[ar-sa]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."
+
+[he-il]
+name = "Remark42 (Community)"
+auth = "LFY"
+descript = "A lightweight, privacy-focused self-hosted commenting engine with embedded BoltDB storage, Markdown support, multi-provider login (OAuth/Email/Anonymous), and automatic backups, keeping all comments and data on your local NAS. Unofficial third-party package based on the open-source Remark42 project (MIT License). Upstream: https://github.com/umputun/remark42"
+release_note = "1. Initial release 1.19.0, unmodified packaging of the official Docker Hub multi-arch image umputun/remark42:v1.19.0 (x86_64 / aarch64).</br>2. Runs offline-ready as non-root user (UID/GID 1001:1001) with auto-generated random SECRET (0600), persistent ./data:/srv/var storage, and /usr/local/bin/healthcheck (/ping) probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18442). Built-in interactive demo UI is at http://<NAS-IP>:18442/web/ (root / returns 404 by upstream design). SECRET is auto-generated into data/.secret on first start; before public deployment, configure a real REMARK_URL behind an HTTPS reverse proxy, enable OAuth/Email auth providers, and optionally set AUTH_ANON=false."

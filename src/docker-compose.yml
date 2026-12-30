@@ -1,0 +1,40 @@
+version: "3.8"
+
+services:
+  lfy-remark42:
+    image: umputun/remark42:v1.19.0
+    container_name: lfy-remark42
+    restart: unless-stopped
+    user: "1001:1001"
+    ports:
+      - "18442:8080"
+    volumes:
+      - ./data:/srv/var
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - REMARK_URL=${REMARK_URL:-http://127.0.0.1:18442}
+      - SITE=${SITE:-remark}
+      - AUTH_ANON=${AUTH_ANON:-true}
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        if [ -z "$${SECRET:-}" ]; then
+          if [ ! -s /srv/var/.secret ]; then
+            (umask 077 && dd if=/dev/urandom bs=32 count=1 2>/dev/null | od -An -tx1 | tr -d ' \n' > /srv/var/.secret.tmp && [ -s /srv/var/.secret.tmp ] && mv /srv/var/.secret.tmp /srv/var/.secret)
+          fi
+          SECRET=$$(cat /srv/var/.secret)
+          export SECRET
+        fi
+        exec /srv/remark42 server
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/healthcheck"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18442
+    protocol: http
