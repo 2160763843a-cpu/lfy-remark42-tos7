@@ -155,3 +155,10 @@ measures, third-party sharing, deletion channel):
 https://github.com/2160763843a-cpu/lfy-remark42-tos7/blob/main/PRIVACY.md
 
 Third-party API disclosure: No third-party APIs are called by default. Optional OAuth login providers, if you configure them, exchange authentication data with the provider you choose.
+
+## 审核整改说明（清单 TOS-APP-CL-20261231-01）
+
+- On Hold 原因（应用打不开）：上游 Remark42 根路径 `/` 按设计返回 404，内置界面在 `/web/`。原包 config.ini 的打开地址指向根路径，已改为 `http://${ip}:18442/web/`；本地实测 `/web/` 返回 200、`/api/v1/ping` 返回 pong。
+- C10/C2：源码仓库公开，README 完整；上游 MIT 许可证全文见 LICENSE，应用名为 Remark42 (Community)，图标自绘，与上游无隶属关系。
+- C3：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-remark42-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道。
+- T1（CVE）：原样引用官方镜像 umputun/remark42:v1.19.0 不做修改，上游发布修复版本后第一时间升级；局域网非 root（1001:1001）运行，未修复前请勿直接暴露公网。
